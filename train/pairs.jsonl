@@ -1,0 +1,3 @@
+{"q": "What is the refund policy?", "pos": "Our refund policy allows returns within 30 days of purchase with a full refund to the original payment method.", "neg": "Contact our support team via email at support@company.com for any inquiries."}
+{"q": "How do I contact support?", "pos": "You can contact our support team via email at support@company.com or call us at 1-800-123-4567.", "neg": "Our refund policy allows returns within 30 days of purchase."}
+{"q": "What are the pricing plans?", "pos": "We offer three pricing plans: Basic at $9/month, Pro at $29/month, and Enterprise at $99/month.", "neg": "Our refund policy allows returns within 30 days of purchase."}

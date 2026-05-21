@@ -1,0 +1,3 @@
+{"question": "What is the refund policy?", "expected_keywords": ["refund", "policy"], "expected_sources": ["data/raw/refund_policy.txt"]}
+{"question": "How do I contact support?", "expected_keywords": ["support", "contact"], "expected_sources": ["data/raw/support.txt"]}
+{"question": "What are the pricing plans?", "expected_keywords": ["plan", "price"], "expected_sources": ["data/raw/pricing.txt"]}
